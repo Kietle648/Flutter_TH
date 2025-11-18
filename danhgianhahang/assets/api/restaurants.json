@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "Nhà hàng Biển Xanh",
+        "address": "123 Lê Lợi, TP.HCM",
+        "image": "assets/images/nhahang1.png"
+    },
+    {
+        "id": 2,
+        "name": "Quán Lẩu Bò Ba Toa",
+        "address": "45 Nguyễn Huệ, Đà Nẵng",
+        "image": "assets/images/nhahang2.png"
+    }
+]

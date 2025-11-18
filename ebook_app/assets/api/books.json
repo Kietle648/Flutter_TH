@@ -1,0 +1,14 @@
+[
+  {
+    "id": "book_1",
+    "title": "Dế Mèn Phiêu Lưu Ký",
+    "author": "Tô Hoài",
+    "file": "assets/books/de-men.txt"
+  },
+  {
+    "id": "book_2",
+    "title": "Sherlock Holmes – Tập 1",
+    "author": "Arthur Conan Doyle",
+    "file": "assets/books/sherlock.txt"
+  }
+]
